@@ -1,0 +1,27 @@
+{
+  "name": "ftv1-server",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Servidor Colyseus independente do FTV1 (etapa 1)",
+  "main": "dist/index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js",
+    "test": "tsx test/smoke.ts && tsx test/match.ts && tsx test/mechanics.ts && tsx test/network.ts"
+  },
+  "dependencies": {
+    "@colyseus/schema": "^3.0.0",
+    "@colyseus/ws-transport": "^0.16",
+    "colyseus": "^0.16.0"
+  },
+  "devDependencies": {
+    "colyseus.js": "^0.16.0",
+    "@types/node": "^20.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.4.0"
+  }
+}
