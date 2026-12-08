@@ -12,4 +12,4 @@ services:
       - key: TICK_RATE
         value: "30"
       - key: ALLOWED_ORIGINS
-        value: "https://ftvpro.lovable.app,https://id-preview--afbf7cf5-3230-46d7-a44c-9ec15bd1269b.lovable.app"
+        value: "https://ftvpro.lovable.app,https://id-preview--afbf7cf5-3230-46d7-a44c-9ec15bd1269b.lovable.app,https://ftvraiz.lovable.app"
