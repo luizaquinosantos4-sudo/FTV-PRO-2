@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: ftv1-server
+    runtime: node
+    plan: free
+    buildCommand: cd server && npm install --include=dev && npm run build
+    startCommand: cd server && npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: TICK_RATE
+        value: "30"
+      - key: ALLOWED_ORIGINS
+        value: "https://ftvpro.lovable.app,https://id-preview--afbf7cf5-3230-46d7-a44c-9ec15bd1269b.lovable.app"
